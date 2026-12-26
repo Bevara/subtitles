@@ -1,0 +1,64 @@
+{
+    "name": "subtitles",
+    "version": "1.0.0",
+    "description": "Subtitle reader: SRT, WebVTT, TTML/IMSC, EBU STL, SCC, SSA/ASS",
+    "filters": [
+        "subsdec"
+    ],
+    "help": "This filter reads subtitle files - SubRip, WebVTT, TTML (IMSC text, EBU-TT-D, SMPTE-TT), EBU STL, Scenarist SCC, SubStation Alpha, digital cinema - and the text tracks of MP4 films (tx3g, wvtt, stpp), and gives them as one WebVTT file. The universal-track element of a page shows it over its video.",
+    "support": [
+        "subtitle"
+    ],
+    "sources": "https://codeload.github.com/Bevara/subtitles/zip/refs/heads/main",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "subsdec": "dec_subs.c"
+    },
+    "Format": [
+        "SRT",
+        "WebVTT",
+        "TTML",
+        "IMSC",
+        "EBU STL",
+        "SCC",
+        "SSA",
+        "ASS"
+    ],
+    "extension": {
+        "srt": "subtitle",
+        "vtt": "subtitle",
+        "ass": "subtitle",
+        "ssa": "subtitle",
+        "ttml": "subtitle",
+        "dfxp": "subtitle",
+        "itt": "subtitle",
+        "scc": "subtitle"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "The specifications are public: W3C (WebVTT, TTML, IMSC) under its royalty-free policy, EBU Tech 3264, CEA-608 as published by the FCC. No patent is known to apply",
+        "checked": "2026-12-26"
+    }
+}
